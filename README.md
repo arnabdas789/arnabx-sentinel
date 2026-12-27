@@ -1,6 +1,6 @@
 # 🛰️ ArnabX Sentinel — Automated SRE Uptime Monitor
 
-![Release](https://shields.io) ![License](https://shields.io) ![CI](https://shields.io)
+![Release](https://img.shields.io/badge/release-v1.0.0-38bdf8?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-10b981?style=flat-square) ![CI](https://img.shields.io/badge/CI-passing-22c55e?style=flat-square)
 
 Automated health-check & latency monitoring engine auditing all **10 ArnabX Live Cloud Services** every 6 hours via GitHub Actions.
 
