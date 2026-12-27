@@ -1,58 +1,47 @@
 import urllib.request, time, json, datetime
-
-base = "https://arnabdas789." + "github.io/"
 targets = [
-    ("Master Ecosystem Hub", base + "arnabx-ecosystem-hub/"),
-    ("Nexus OS (12-in-1)", base + "arnabx-nexus/"),
-    ("Cloud Studio", base + "arnabx-cloud-studio/"),
-    ("Profile Suite", base + "awesome-github-profile-templates/"),
-    ("AI & Data Studio", base + "arnabx-ai-studio/"),
-    ("Cyber Vault", base + "arnabx-cyber-vault/"),
-    ("UI Design Kit", base + "arnabx-ui-kit/"),
-    ("Webhook & Network Lab", base + "arnabx-webhook-lab/"),
-    ("Data Forge SQL", base + "arnabx-data-forge/"),
-    ("DevOps Cockpit", base + "arnabx-devops-cockpit/"),
-    ("Official Docs Portal", base + "arnabx-docs/"),
-    ("Automated DevLog", base + "arnabx-devlog/"),
-    ("Arch System Design Lab", base + "arnabx-arch-lab/"),
-    ("Parser & Regex Lab", base + "arnabx-parser-lab/"),
-    ("Sentinel Status Page", base + "arnabx-sentinel/"),
-    ("Git Branch Graph", base + "arnabx-git-graph/"),
-    ("Perf & Core Vitals Lab", base + "arnabx-perf-lab/"),
-    ("WCAG Color Studio", base + "arnabx-color-studio/"),
-    ("Math & Stats Engine", base + "arnabx-math-engine/")
+    ("arnabx-ai-studio", "https://arnabdas789.github.io/arnabx-ai-studio/"),
+    ("arnabx-algo-lab", "https://arnabdas789.github.io/arnabx-algo-lab/"),
+    ("arnabx-arch-lab", "https://arnabdas789.github.io/arnabx-arch-lab/"),
+    ("arnabx-base-conv", "https://arnabdas789.github.io/arnabx-base-conv/"),
+    ("arnabx-cloud-studio", "https://arnabdas789.github.io/arnabx-cloud-studio/"),
+    ("arnabx-color-studio", "https://arnabdas789.github.io/arnabx-color-studio/"),
+    ("arnabx-cron-studio", "https://arnabdas789.github.io/arnabx-cron-studio/"),
+    ("arnabx-cyber-vault", "https://arnabdas789.github.io/arnabx-cyber-vault/"),
+    ("arnabx-data-forge", "https://arnabdas789.github.io/arnabx-data-forge/"),
+    ("arnabx-devlog", "https://arnabdas789.github.io/arnabx-devlog/"),
+    ("arnabx-devops-cockpit", "https://arnabdas789.github.io/arnabx-devops-cockpit/"),
+    ("arnabx-docs", "https://arnabdas789.github.io/arnabx-docs/"),
+    ("arnabx-ecosystem-hub", "https://arnabdas789.github.io/arnabx-ecosystem-hub/"),
+    ("arnabx-git-graph", "https://arnabdas789.github.io/arnabx-git-graph/"),
+    ("arnabx-ip-subnet", "https://arnabdas789.github.io/arnabx-ip-subnet/"),
+    ("arnabx-jwt-lab", "https://arnabdas789.github.io/arnabx-jwt-lab/"),
+    ("arnabx-math-engine", "https://arnabdas789.github.io/arnabx-math-engine/"),
+    ("arnabx-md-studio", "https://arnabdas789.github.io/arnabx-md-studio/"),
+    ("arnabx-nexus", "https://arnabdas789.github.io/arnabx-nexus/"),
+    ("arnabx-parser-lab", "https://arnabdas789.github.io/arnabx-parser-lab/"),
+    ("arnabx-perf-lab", "https://arnabdas789.github.io/arnabx-perf-lab/"),
+    ("arnabx-qr-forge", "https://arnabdas789.github.io/arnabx-qr-forge/"),
+    ("arnabx-sentinel", "https://arnabdas789.github.io/arnabx-sentinel/"),
+    ("arnabx-svg-forge", "https://arnabdas789.github.io/arnabx-svg-forge/"),
+    ("arnabx-time-zone", "https://arnabdas789.github.io/arnabx-time-zone/"),
+    ("arnabx-ui-kit", "https://arnabdas789.github.io/arnabx-ui-kit/"),
+    ("arnabx-uuid-lab", "https://arnabdas789.github.io/arnabx-uuid-lab/"),
+    ("arnabx-webhook-lab", "https://arnabdas789.github.io/arnabx-webhook-lab/"),
+    ("arnabx-yaml-json", "https://arnabdas789.github.io/arnabx-yaml-json/"),
+    ("awesome-github-profile-templates", "https://arnabdas789.github.io/awesome-github-profile-templates/")
 ]
-
-results = []
-for name, url in targets:
+res = []
+for n, url in targets:
     t0 = time.time()
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "ArnabX-Sentinel/1.0"})
-        with urllib.request.urlopen(req, timeout=10) as r:
-            ms = int((time.time() - t0) * 1000)
-            results.append({"name": name, "url": url, "status": r.status, "latency_ms": ms, "healthy": r.status == 200})
-    except Exception as e:
-        results.append({"name": name, "url": url, "status": 0, "latency_ms": 0, "healthy": False})
-
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent":"ArnabX-Sentinel"}), timeout=8) as r:
+            res.append({"name":n,"url":url,"status":r.status,"latency_ms":int((time.time()-t0)*1000),"healthy":r.status==200})
+    except Exception:
+        res.append({"name":n,"url":url,"status":0,"latency_ms":0,"healthy":False})
 now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-report = {"updated_at": now, "total": len(results), "online": sum(1 for x in results if x["healthy"]), "services": results}
-json.dump(report, open("status.json", "w"), indent=2)
-
-rows = "\n".join(f"| {'🟢 Operational' if x['healthy'] else '🔴 Down'} | [{x['name']}]({x['url']}) | `{x['status']}` | `{x['latency_ms']} ms` |" for x in results)
-readme = f"""# 🛰️ ArnabX Sentinel — Automated SRE Uptime Monitor
-
-Automated health-check & latency monitoring engine auditing all **10 ArnabX Live Cloud Services** every 6 hours via GitHub Actions.
-
-⭐ **If you like automated SRE & DevOps tooling, give this repo a Star!** ⭐
-
-🔗 **Live Status Page:** `{base}arnabx-sentinel/`
-
-### 📊 Live Service Health ({report['online']}/{report['total']} Online)
-*Last Checked: {now}*
-
-| State | Service | HTTP | Latency |
-| :--- | :--- | :---: | :---: |
-{rows}
-"""
-open("README.md", "w").write(readme)
-print(f"✅ Audited {report['online']}/{report['total']} services successfully!")
+rep = {"updated_at":now,"total":len(res),"online":sum(1 for x in res if x["healthy"]),"services":res}
+json.dump(rep, open("status.json","w"), indent=2)
+rows = "\n".join(f"| {'🟢' if x['healthy'] else '🔴'} | [{x['name']}]({x['url']}) | `{x['status']}` | `{x['latency_ms']}ms` |" for x in res)
+open("README.md","w").write(f"# 🛰️ ArnabX Sentinel ({rep['online']}/{rep['total']} Online)\n*Last Checked: {now}*\n\n| State | Service | HTTP | Latency |\n| :--- | :--- | :---: | :---: |\n{rows}\n")
+print(f"✅ Audited {rep['online']}/{rep['total']} services!")
