@@ -1,76 +1,111 @@
 {
-  "updated_at": "2026-12-27 03:49 UTC",
-  "total": 10,
-  "online": 10,
+  "updated_at": "2026-12-27 04:55 UTC",
+  "total": 15,
+  "online": 15,
   "services": [
     {
       "name": "Master Ecosystem Hub",
       "url": "https://arnabdas789.github.io/arnabx-ecosystem-hub/",
       "status": 200,
-      "latency_ms": 586,
+      "latency_ms": 958,
       "healthy": true
     },
     {
       "name": "Nexus OS (12-in-1)",
       "url": "https://arnabdas789.github.io/arnabx-nexus/",
       "status": 200,
-      "latency_ms": 643,
+      "latency_ms": 515,
       "healthy": true
     },
     {
       "name": "Cloud Studio",
       "url": "https://arnabdas789.github.io/arnabx-cloud-studio/",
       "status": 200,
-      "latency_ms": 504,
+      "latency_ms": 599,
       "healthy": true
     },
     {
       "name": "Profile Suite",
       "url": "https://arnabdas789.github.io/awesome-github-profile-templates/",
       "status": 200,
-      "latency_ms": 516,
+      "latency_ms": 511,
       "healthy": true
     },
     {
       "name": "AI & Data Studio",
       "url": "https://arnabdas789.github.io/arnabx-ai-studio/",
       "status": 200,
-      "latency_ms": 616,
+      "latency_ms": 614,
       "healthy": true
     },
     {
       "name": "Cyber Vault",
       "url": "https://arnabdas789.github.io/arnabx-cyber-vault/",
       "status": 200,
-      "latency_ms": 507,
+      "latency_ms": 612,
       "healthy": true
     },
     {
       "name": "UI Design Kit",
       "url": "https://arnabdas789.github.io/arnabx-ui-kit/",
       "status": 200,
-      "latency_ms": 719,
+      "latency_ms": 614,
       "healthy": true
     },
     {
       "name": "Webhook & Network Lab",
       "url": "https://arnabdas789.github.io/arnabx-webhook-lab/",
       "status": 200,
-      "latency_ms": 504,
+      "latency_ms": 717,
       "healthy": true
     },
     {
       "name": "Data Forge SQL",
       "url": "https://arnabdas789.github.io/arnabx-data-forge/",
       "status": 200,
-      "latency_ms": 520,
+      "latency_ms": 613,
       "healthy": true
     },
     {
       "name": "DevOps Cockpit",
       "url": "https://arnabdas789.github.io/arnabx-devops-cockpit/",
       "status": 200,
-      "latency_ms": 611,
+      "latency_ms": 512,
+      "healthy": true
+    },
+    {
+      "name": "Official Docs Portal",
+      "url": "https://arnabdas789.github.io/arnabx-docs/",
+      "status": 200,
+      "latency_ms": 439,
+      "healthy": true
+    },
+    {
+      "name": "Automated DevLog",
+      "url": "https://arnabdas789.github.io/arnabx-devlog/",
+      "status": 200,
+      "latency_ms": 582,
+      "healthy": true
+    },
+    {
+      "name": "Arch System Design Lab",
+      "url": "https://arnabdas789.github.io/arnabx-arch-lab/",
+      "status": 200,
+      "latency_ms": 614,
+      "healthy": true
+    },
+    {
+      "name": "Parser & Regex Lab",
+      "url": "https://arnabdas789.github.io/arnabx-parser-lab/",
+      "status": 200,
+      "latency_ms": 421,
+      "healthy": true
+    },
+    {
+      "name": "Sentinel Status Page",
+      "url": "https://arnabdas789.github.io/arnabx-sentinel/",
+      "status": 200,
+      "latency_ms": 601,
       "healthy": true
     }
   ]

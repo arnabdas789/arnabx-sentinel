@@ -11,7 +11,12 @@ targets = [
     ("UI Design Kit", base + "arnabx-ui-kit/"),
     ("Webhook & Network Lab", base + "arnabx-webhook-lab/"),
     ("Data Forge SQL", base + "arnabx-data-forge/"),
-    ("DevOps Cockpit", base + "arnabx-devops-cockpit/")
+    ("DevOps Cockpit", base + "arnabx-devops-cockpit/"),
+    ("Official Docs Portal", base + "arnabx-docs/"),
+    ("Automated DevLog", base + "arnabx-devlog/"),
+    ("Arch System Design Lab", base + "arnabx-arch-lab/"),
+    ("Parser & Regex Lab", base + "arnabx-parser-lab/"),
+    ("Sentinel Status Page", base + "arnabx-sentinel/")
 ]
 
 results = []
