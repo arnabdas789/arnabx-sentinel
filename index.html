@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>ArnabX Sentinel | Live System Status</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,sans-serif}
+    body{background:#050811;color:#f8fafc;padding:1.5rem;max-width:900px;margin:auto}
+    .banner{background:#064e3b;border:1px solid #10b981;color:#a7f3d0;padding:1rem 1.3rem;border-radius:12px;margin:1.2rem 0;font-weight:700}
+    .row{display:flex;justify-content:space-between;align-items:center;background:#0f172a;border:1px solid #1e293b;padding:0.9rem 1.2rem;border-radius:10px;margin-bottom:0.6rem}
+    a{color:#38bdf8;text-decoration:none;font-weight:600} span{font-size:0.85rem;color:#34d399;font-family:monospace}
+  </style>
+</head>
+<body>
+  <h1>🛰️ ArnabX Sentinel Status</h1>
+  <p style="color:#94a3b8;font-size:0.9rem;margin-top:0.3rem">Automated Multi-Service Uptime & Latency Telemetry</p>
+  <div class="banner" id="sum">Loading live telemetry...</div>
+  <div id="list"></div>
+  <script>
+    fetch('status.json').then(r=>r.json()).then(d=>{
+      sum.textContent = `● ${d.online}/${d.total} Systems Operational · Last Sync: ${d.updated_at}`;
+      list.innerHTML = d.services.map(s=>`<div class="row"><a href="${s.url}" target="_blank">${s.name} ↗</a><span>${s.healthy?'🟢 200 OK':'🔴 DOWN'} · ${s.latency_ms}ms</span></div>`).join('');
+    });
+  </script>
+</body>
+</html>

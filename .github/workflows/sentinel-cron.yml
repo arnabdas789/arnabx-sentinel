@@ -1,0 +1,18 @@
+name: Sentinel Uptime Audit
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 monitor.py
+      - run: |
+          git config user.name "ArnabX Sentinel Bot"
+          git config user.email "bot@github.com"
+          git add README.md status.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(sre): update live service uptime & latency report" && git push)
