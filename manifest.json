@@ -1,9 +1,8 @@
 {
-  "name": "ArnabX Sentinel Status",
-  "short_name": "Sentinel Status",
-  "description": "Automated Multi-Service SRE Uptime Monitor & Latency Dashboard",
-  "start_url": "./",
+  "name": "Sentinel",
+  "short_name": "Sentinel",
+  "start_url": ".",
   "display": "standalone",
-  "background_color": "#050811",
+  "background_color": "#0f172a",
   "theme_color": "#38bdf8"
 }
