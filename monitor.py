@@ -16,7 +16,11 @@ targets = [
     ("Automated DevLog", base + "arnabx-devlog/"),
     ("Arch System Design Lab", base + "arnabx-arch-lab/"),
     ("Parser & Regex Lab", base + "arnabx-parser-lab/"),
-    ("Sentinel Status Page", base + "arnabx-sentinel/")
+    ("Sentinel Status Page", base + "arnabx-sentinel/"),
+    ("Git Branch Graph", base + "arnabx-git-graph/"),
+    ("Perf & Core Vitals Lab", base + "arnabx-perf-lab/"),
+    ("WCAG Color Studio", base + "arnabx-color-studio/"),
+    ("Math & Stats Engine", base + "arnabx-math-engine/")
 ]
 
 results = []
