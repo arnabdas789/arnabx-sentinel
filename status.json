@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 14:29 UTC",
+  "updated_at": "2026-12-29 23:02 UTC",
   "total": 30,
   "online": 30,
   "services": [
@@ -7,210 +7,210 @@
       "name": "arnabx-ai-studio",
       "url": "https://arnabdas789.github.io/arnabx-ai-studio/",
       "status": 200,
-      "latency_ms": 62,
+      "latency_ms": 146,
       "healthy": true
     },
     {
       "name": "arnabx-algo-lab",
       "url": "https://arnabdas789.github.io/arnabx-algo-lab/",
       "status": 200,
-      "latency_ms": 106,
+      "latency_ms": 173,
       "healthy": true
     },
     {
       "name": "arnabx-arch-lab",
       "url": "https://arnabdas789.github.io/arnabx-arch-lab/",
       "status": 200,
-      "latency_ms": 65,
+      "latency_ms": 142,
       "healthy": true
     },
     {
       "name": "arnabx-base-conv",
       "url": "https://arnabdas789.github.io/arnabx-base-conv/",
       "status": 200,
-      "latency_ms": 63,
+      "latency_ms": 142,
       "healthy": true
     },
     {
       "name": "arnabx-cloud-studio",
       "url": "https://arnabdas789.github.io/arnabx-cloud-studio/",
       "status": 200,
-      "latency_ms": 122,
+      "latency_ms": 196,
       "healthy": true
     },
     {
       "name": "arnabx-color-studio",
       "url": "https://arnabdas789.github.io/arnabx-color-studio/",
       "status": 200,
-      "latency_ms": 39,
+      "latency_ms": 135,
       "healthy": true
     },
     {
       "name": "arnabx-cron-studio",
       "url": "https://arnabdas789.github.io/arnabx-cron-studio/",
       "status": 200,
-      "latency_ms": 48,
+      "latency_ms": 186,
       "healthy": true
     },
     {
       "name": "arnabx-cyber-vault",
       "url": "https://arnabdas789.github.io/arnabx-cyber-vault/",
       "status": 200,
-      "latency_ms": 98,
+      "latency_ms": 195,
       "healthy": true
     },
     {
       "name": "arnabx-data-forge",
       "url": "https://arnabdas789.github.io/arnabx-data-forge/",
       "status": 200,
-      "latency_ms": 124,
+      "latency_ms": 165,
       "healthy": true
     },
     {
       "name": "arnabx-devlog",
       "url": "https://arnabdas789.github.io/arnabx-devlog/",
       "status": 200,
-      "latency_ms": 63,
+      "latency_ms": 166,
       "healthy": true
     },
     {
       "name": "arnabx-devops-cockpit",
       "url": "https://arnabdas789.github.io/arnabx-devops-cockpit/",
       "status": 200,
-      "latency_ms": 49,
+      "latency_ms": 176,
       "healthy": true
     },
     {
       "name": "arnabx-docs",
       "url": "https://arnabdas789.github.io/arnabx-docs/",
       "status": 200,
-      "latency_ms": 84,
+      "latency_ms": 137,
       "healthy": true
     },
     {
       "name": "arnabx-ecosystem-hub",
       "url": "https://arnabdas789.github.io/arnabx-ecosystem-hub/",
       "status": 200,
-      "latency_ms": 95,
+      "latency_ms": 267,
       "healthy": true
     },
     {
       "name": "arnabx-git-graph",
       "url": "https://arnabdas789.github.io/arnabx-git-graph/",
       "status": 200,
-      "latency_ms": 55,
+      "latency_ms": 117,
       "healthy": true
     },
     {
       "name": "arnabx-ip-subnet",
       "url": "https://arnabdas789.github.io/arnabx-ip-subnet/",
       "status": 200,
-      "latency_ms": 38,
+      "latency_ms": 135,
       "healthy": true
     },
     {
       "name": "arnabx-jwt-lab",
       "url": "https://arnabdas789.github.io/arnabx-jwt-lab/",
       "status": 200,
-      "latency_ms": 78,
+      "latency_ms": 120,
       "healthy": true
     },
     {
       "name": "arnabx-math-engine",
       "url": "https://arnabdas789.github.io/arnabx-math-engine/",
       "status": 200,
-      "latency_ms": 47,
+      "latency_ms": 118,
       "healthy": true
     },
     {
       "name": "arnabx-md-studio",
       "url": "https://arnabdas789.github.io/arnabx-md-studio/",
       "status": 200,
-      "latency_ms": 91,
+      "latency_ms": 166,
       "healthy": true
     },
     {
       "name": "arnabx-nexus",
       "url": "https://arnabdas789.github.io/arnabx-nexus/",
       "status": 200,
-      "latency_ms": 108,
+      "latency_ms": 214,
       "healthy": true
     },
     {
       "name": "arnabx-parser-lab",
       "url": "https://arnabdas789.github.io/arnabx-parser-lab/",
       "status": 200,
-      "latency_ms": 105,
+      "latency_ms": 126,
       "healthy": true
     },
     {
       "name": "arnabx-perf-lab",
       "url": "https://arnabdas789.github.io/arnabx-perf-lab/",
       "status": 200,
-      "latency_ms": 93,
+      "latency_ms": 159,
       "healthy": true
     },
     {
       "name": "arnabx-qr-forge",
       "url": "https://arnabdas789.github.io/arnabx-qr-forge/",
       "status": 200,
-      "latency_ms": 35,
+      "latency_ms": 131,
       "healthy": true
     },
     {
       "name": "arnabx-sentinel",
       "url": "https://arnabdas789.github.io/arnabx-sentinel/",
       "status": 200,
-      "latency_ms": 49,
+      "latency_ms": 150,
       "healthy": true
     },
     {
       "name": "arnabx-svg-forge",
       "url": "https://arnabdas789.github.io/arnabx-svg-forge/",
       "status": 200,
-      "latency_ms": 69,
+      "latency_ms": 163,
       "healthy": true
     },
     {
       "name": "arnabx-time-zone",
       "url": "https://arnabdas789.github.io/arnabx-time-zone/",
       "status": 200,
-      "latency_ms": 94,
+      "latency_ms": 191,
       "healthy": true
     },
     {
       "name": "arnabx-ui-kit",
       "url": "https://arnabdas789.github.io/arnabx-ui-kit/",
       "status": 200,
-      "latency_ms": 85,
+      "latency_ms": 133,
       "healthy": true
     },
     {
       "name": "arnabx-uuid-lab",
       "url": "https://arnabdas789.github.io/arnabx-uuid-lab/",
       "status": 200,
-      "latency_ms": 27,
+      "latency_ms": 136,
       "healthy": true
     },
     {
       "name": "arnabx-webhook-lab",
       "url": "https://arnabdas789.github.io/arnabx-webhook-lab/",
       "status": 200,
-      "latency_ms": 92,
+      "latency_ms": 175,
       "healthy": true
     },
     {
       "name": "arnabx-yaml-json",
       "url": "https://arnabdas789.github.io/arnabx-yaml-json/",
       "status": 200,
-      "latency_ms": 116,
+      "latency_ms": 110,
       "healthy": true
     },
     {
       "name": "awesome-github-profile-templates",
       "url": "https://arnabdas789.github.io/awesome-github-profile-templates/",
       "status": 200,
-      "latency_ms": 43,
+      "latency_ms": 122,
       "healthy": true
     }
   ]
